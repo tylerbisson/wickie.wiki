@@ -65,6 +65,7 @@ anti-social cues that headphones visually display to other people. It is also ca
 shadowing typical headphones create on external sounds; socially isolating a user from
 communication as well as the environmental sounds of a given space. This section will
 investigate the acoustics of this problem and present research on solutions.
+
 By placing Apple earbuds in the ears of Bruel and Kjaer Head and Torso Simulator
 (HATS) 4128C and recording broadband white noise, (Taylor et al, 2016) were able to roughly
 estimate the effect earbud shadowing has on a listener’s perception of external sound. The
@@ -76,6 +77,7 @@ intensity of sound in between 2.5 kHz and 3.5 kHz by as much as 10–20 dB (Malt
 Attenuating this frequency band with an earbud has consequences for the perception of speech
 given that it falls within the range of certain consonants (Hearing Loss, 2015).
 Figure 1.
+
 (Tikander, 2009) investigated the usability of “mic-through” headphone use solely for
 listening to environmental sounds. In order to make the customized Philips SHN2500 used in the
 test acoustically transparent, what (Harma et al, 2003) call a “pseudo-acoustic environment,”
@@ -92,6 +94,7 @@ was added or augmented. The largest annoyances for uses were were distortions ca
 system itself, especially low-frequency sounds within the head that occur when the ear is
 blocked. This phenomenon, known as the occlusion effect is exacerbated in by common
 activities like eating, drinking, and running.
+
 (Martin et al, 2009) improve upon Tinkanders design by using non-modified
 commercially available earbuds and earpieces that deliver high-quality augmented reality audio
 without occluding the ear canal (Etymotic Research ER4P MicroPro earphone drivers with
@@ -105,7 +108,9 @@ the ear canal as long as filters are used to compensate for the coloration of th
 themselves. Unfortunately, this lack of occlusion may generally have negative implications for
 low-frequency response. It is also worth mentioning that head tracking was not used in this test,
 rather, participants were required to keep their head still.
-Problems of Superimposing Sound onto the Outside World
+
+## Problems of Superimposing Sound onto the Outside World
+
 A truly immersive augmented reality audio experience not only allows sounds from the
 outside world to reach a user, it artificially superimposes audio onto the outside world. One
 important element of this task is matching audio output to the acoustic space of the listener.
@@ -116,7 +121,9 @@ process was taken (The Making of Soundwalk, 2015). However, for the vast majorit
 on the platform, the audio recorded does not match the acoustic space. This section will begin by
 overviewing options for modeling the acoustics of physical spaces for augmented reality audio
 tours and will progress into a discussion on localization of superimposed audio.
-I. Modeling the Acoustics of Physical Spaces
+
+### I. Modeling the Acoustics of Physical Spaces
+
 (Abel et al, 2014) have developed a novel, real-time, time-domain-based algorithm they
 call Modal Reverberation. This algorithm allows for artificial reverberation and iterative
 convolution (such as that of Alvin Lucier's “I am Sitting in a Room”) by utilizing a parallel set of
@@ -128,6 +135,7 @@ recreate nearly any acoustic environment in high quality. This means that, theor
 narration in an audio tour could be imposed onto any environment a user finds themself in. The
 limitation of this possibility is that it requires real or artificial impulse responses to exist for
 every location the listener may enter during a given experience.
+
 Although this requirement would seem to make the possibility of Modal Reverberation
 use at best impractical and at worst impossible, there are some options that could be used to
 make it possible. One possibility would be to use OpenAirLib, a Javascript library that allows
@@ -140,6 +148,7 @@ API for impulse responses and convolving them with audio in real time is likely 
 intensive and impractical for real-time use. Perhaps accessing a set of RIR’s and utilizing Modal
 Reverberation based on modal frequencies of the impulse responses could be effectively used in
 real-time in an AR experience that is non-linear but has boundaries.
+
 Another possibility that could allow real-time modeling of an acoustic space in
 conjunction with modal reverberation is a technique that allows deep neural networks to estimate
 the late-reverberation characteristics of a given room through images alone (Kon et al, 2018).
@@ -148,6 +157,7 @@ propagation with 3D reconstruction techniques, meaning it could potential be sca
 for augmented reality audio experiences in unrestricted locations. This technique has advantages
 over the possibilities suggested by OpenAirLib considering that gathering impulse responses
 from real world environments poses a number of practical problems.
+
 (Jot et al, 2016) present a strategy that directly addresses the need for rendering
 superimposed environments for headphone-based augmented reality audio applications. The
 authors present a scalable method for utilizing 3D audio algorithms to match the environmental
@@ -163,16 +173,20 @@ audio because it may allow artificially reverberated audio to more closely refle
 location. Despite this, Reardon et al. question the urgency of this process stating that
 psychoacoustic tests need to be performed to determine if there are perceptual changes in a RIR
 resulting from this technique.
-II. Localizing Superimposed Audio
+
+### II. Localizing Superimposed Audio
+
 Beyond mimicking the acoustic space of a listener, augmented reality audio applications
 require users to be able to localize virtual sound sources outside of their head, a process known
 as externalization. (Harma et al, 2003) describe five major factors that effect the success of
 externalization of virtual sound sources which can be summarized as follows:
+
 1. Spectrum differences in either ear signal due to head-related transfer functions
 2. Acoustic cues such as reverberation
 3. Dynamic cues such as head motion and other movements of a user or source
 4. Connection of virtual sound sources to visible real-world objects
 5. User’s expectations of a system’s performance
+
 (Harma et al, 2003) conducted a listening test that mixed real-world environmental
 sounds and virtual sound through a set of mic-through headphones. Resembling a type of Turing
 test, the researchers found that users were not able to differentiate between real and virtual sound
@@ -181,6 +195,7 @@ system allowed for localization on par with ER1 earphones, standard earphones us
 virtual auditory space stimuli. Despite its strengths at localization, the ER4P - EP1 system does
 not pass the “Turing test” described by (Harma et al, 2003) because its lack of low-frequency
 information clearly differentiates its sound from real sound sources.
+
 Bone conduction headphones offer advantages over traditional headphones for
 augmented reality audio tours due to the fact that they allow for almost entirely unaltered sound
 from the outside world to reach a listener’s ears. Unfortunately, they present problems for sound
@@ -192,93 +207,91 @@ authors found that bone conduction headphones performed more poorly than
 Despite these findings, the authors tested spatialized audio using synthesized tones that did not
 utilize the localization cues of complex sounds in a natural environment. As a result, it is unclear
 whether or not the bone conduction process itself is leading to localization issues or whether the
-headphone technology at the time of this test was to be blamed. Contemporary bone conduction
-headphones headphones such as AfterShokz’ “Trekz Air” model, that is claimed to have a
+headphone technology at the time of this test was to be blamed. Contemporary bone conduction headphones such as AfterShokz’ “Trekz Air” model, that is claimed to have a
 20Hz~20KHz range (AfterShokz), have a far greater frequency than those used at the time of the
 test; an AudioBone model with a frequency range of 50Hz-4kHz. The higher frequency range of
 contemporary bone conduction headphones may enhance the possibility of sound localization by
 allowing for interaural intensity difference directional cues (DeLiang, 2016).
 
-## Conclusion
-The research surveyed in this paper has implications for the success of future augmented
-reality audio tour applications. An ability to hear sounds from the outside world while one is on a
-tour allows for open communication and immersion in a physical space that is not possible with
-normal headphones or earbuds that block external sounds. Effective superimposition of virtual
-sound sources on an audio tour could also result in a better sense of immersion in a tour
-experience. This requires placing sound both within a virtual acoustic environment and providing
-clues for the user to be able to interpret the intended location of the virtual sound source.
-Ultimately, the success of an augmented reality audio platform is likely to be determined not by
-high-quality technology or content alone, but a pairing of each that is just now becoming
-possible.
-11
-Tyler Bisson
-August 12, 2018
-Acoustics
-Ernesto Valenzuela
-Works Cited
+
+## Works Cited
+
 Abel, J. S., Coffin, S., & Spratt, K. (2014, October). A modal architecture for artificial
 reverberation with application to room acoustics modeling. In Audio Engineering Society
 Convention 137. Audio Engineering Society
+
 AfterShokz. (n.d.). Trekz Air. Retrieved from
 https://aftershokz.com/collections/wireless/products/trekz-air
+
 Bederson, B. B. (1995, May). Audio augmented reality: a prototype automated tour guide. In
 Conference companion on Human factors in computing systems (pp. 210-211). ACM.
 Chicago
-Blank, S. (2013). The four steps to the epiphany successful strategies for products that win.
-California: S. Blank.
+
 Brown, K., Paradis, M., & Murphy, D. (2017, May). OpenAirLib: A JavaScript Library for the
 Acoustics of Spaces. In Audio Engineering Society Convention 142. Audio Engineering
 Society. Chicago
+
 DeLiang, W., & Brown, G. J. (2006). Computational auditory scene analysis: Principles,
 algorithms, and applications. Hoboken (New Jersey): John Wiley & Sons.
 Hearing Loss. (2015, July 24). Retrieved from
 https://www.cdc.gov/ncbddd/hearingloss/sound.html
+
 Jot, J. M., & Lee, K. S. (2016, September). Augmented Reality Headphone Environment
 Rendering. In Audio Engineering Society Conference: 2016 AES International
 Conference on Audio for Virtual and Augmented Reality. Audio Engineering Society.
+
 Kon, H., & Koike, H. (2018, May). Deep Neural Networks for Cross-Modal Estimations of
 Acoustic Reverberation Characteristics from Two-Dimensional Images. In Audio
 Engineering Society Convention 144. Audio Engineering Society.
+
 Lindeman, R. W., Noma, H., & de Barros, P. G. (2007, November). Hear-through and
 mic-through augmented reality: Using conduction to display spatialized audio. In
 Proceedings of the 2007 6th IEEE and ACM International Symposium on Mixed and
 Augmented Reality (pp. 1-4). IEEE Computer Society.
+
 Maltby, M. (2012). A supplementary dictionary of audiology. Oxford: Oxford University Press.
+
 Mason, A. (2017, June 14). Spontaneous Immersion – Detour Blog – Medium. Retrieved from
 https://medium.com/detour-dot-com/spontaneous-immersion-18e14699f946
-12
-Tyler Bisson
-August 12, 2018
-Acoustics
-Ernesto Valenzuela
+
 Martin, A., Jin, C., & Schaik, A. V. (2009). Psychoacoustic evaluation of systems for delivering
 spatialized augmented-reality audio. Journal of the Audio Engineering Society, 57(12),
 1016-1027.
+
 Mynatt, E. D., Back, M., Want, R., & Frederick, R. (1997, October). Audio Aura: Light-weight
 audio augmented reality. In Proceedings of the 10th annual ACM symposium on User
 interface software and technology (pp. 211-212). ACM.
+
 Pierce, D. (2017, November 02). Inside the Downfall of a Wildly Ambitious Hardware Startup.
 Retrieved from https://www.wired.com/story/inside-the-downfall-of-doppler-labs/
+
 Perez, S. (2018, April 24). Bose acquires Andrew Mason's walking tour startup, Detour.
 Retrieved from
 https://techcrunch.com/2018/04/24/bose-acquires-andrew-masons-walking-tour-startup-detour
 /
+
 Reardon, G. (2017, October). Early Reflection Remapping in Synthetic Room Impulse
 Responses: Theoretical Foundation. In Audio Engineering Society Convention 143. Audio
 Engineering Society.
+
 Taylor, R. W., & Miranda, L. (2016, September). Hyper-Compression, Environmental Noise and
 Preferences for the Ear Bud Listening Experience. In Audio Engineering Society Convention
 141. Audio Engineering Society.
+
 The Making of Soundwalk: Tenderloin. (2015, February 12). Retrieved from
 https://www.youtube.com/watch?v=6GypZCF9RgU
+
 Tikander, M. (2009). Usability issues in listening to natural sounds with an augmented reality
 audio headset. Journal of the Audio Engineering Society, 57(6), 430-441.
+
 Trew, J. (2018, March 12). Bose sunglasses hands-on: Audio AR makes more sense than you
 think. Retrieved from
 https://www.engadget.com/2018/03/10/bose-sunglasses-hands-on-audio-ar-makes-more-sense
 -than-you-thi/
+
 Valimaki, V., Parker, J. D., Savioja, L., Smith, J. O., & Abel, J. S. (2012). Fifty years of artificial
 reverberation. IEEE Transactions on Audio, Speech, and Language Processing, 20(5),
 1421-1448
+
 Vaughan-Nichols, S. J. (2009). Augmented reality: No longer a novelty?. Computer, 42(12).
 13
