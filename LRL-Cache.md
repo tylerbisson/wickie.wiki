@@ -1,8 +1,7 @@
 ## LRL (Last Recently Listened Cache)
 
-Reward - Cate le Bon (5)
-
-Chris Cohen - Chris Cohen (6)
+Reward - Cate le Bon (5)<br/>
+Chris Cohen - Chris Cohen (6)<br/>
 Joyful - Andras (3)
 Neighborhoods - Ernest Hood (3)
 Uzun Havalar - Anadol (1)
