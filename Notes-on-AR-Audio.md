@@ -1,15 +1,15 @@
 ## Introduction
 
-At the time of writing the notes below (mid 2018), the highest quality and profile audio tour application in my estimation was Detour, a rebound venture from Groupon founder Andrew Mason, who happens to have a degree in music technology, like myself. Despite seemingly positive reception from critics and users, Mason dropped the project in favor of an machine-listening based audio editing technology that emerged from the painstaking process of creating Detour's content. Later in the year, this content would be purchased by Bose at an undisclosed price and their app was no longer available for download. 
+At the time of writing the notes below (mid 2018), the highest quality and profile audio tour application in my estimation was Detour, a rebound venture from Groupon founder Andrew Mason, who happens to have a degree in music technology, like myself. Despite seemingly positive reception from critics and users, Mason dropped the project in favor of a machine-listening based audio editing technology that emerged from the painstaking process of creating Detour's content. Later in the year, this content would be purchased by Bose at an undisclosed price and Detour was no longer available for download. 
 
-I had enjoyed Detour, so in the wake of its shuttering, I did some research into what went wrong with the app. The reach goal was to map these pitfalls and understand what would go into designing and developing an app to replace it. Steve Blank, a Silicon Valley Entrepreneur and famed evangelist of the Lean Startup
+I had enjoyed Detour, so in the wake of its shuttering, I did some research into what went wrong. The reach goal was to map these pitfalls and understand what would go into designing and developing an app to replace it. Steve Blank, a Silicon Valley Entrepreneur and famed evangelist of the Lean Startup
 movement has said that “the greatest risk—and hence the greatest cause of failure—in startups is
 not in the development of the new product but in the development of customers and markets
-(Blank, 2013).” In the case of Detour, I wondered whether or not Detour was hurt by
+(Blank, 2013).” In the case of Detour, I wondered if Detour was hurt by
 arriving before a market was interested or even aware of the possibilities afforded by augmented
 reality audio, which is what Detour had offered, albeit in a lo-fi sense. 
 
-The notes below overview augmented reality audio's history as well as two
+Apart from the Steve Blank style customer-discovery exercises I conducted to answer this question, I gathered the notes below which overview augmented reality audio's history as well as two
 problem areas with augmented reality audio tours from an acoustics-based standpoint: problems
 of letting sound in and problems of superimposing sound onto the outside world.
 
