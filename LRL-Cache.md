@@ -1,3 +1,5 @@
+Every time I listen to a record I enjoy, I place it on the top of this list and mark how many times I've listened to it since this list began (Summmer 2019). It's a little like an LRU Cache because whenever someone asks me what music I like, I look at the top of this list for easy reference. 
+
 ## LRL (Last Recently Listened Cache)
 
 Reward - Cate le Bon (5)<br/>
