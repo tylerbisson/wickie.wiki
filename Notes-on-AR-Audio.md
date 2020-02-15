@@ -44,7 +44,9 @@ platform, Bose has been touting a pair of sunglasses with a very thin mini-speak
 audio into your ears. Headtracking is made possible with a nine-axis IMU sensor that, in
 combination with your phone's GPS, knows where you are and exactly what direction you're
 looking in (Trew, 2018).
-Problems of Letting Sound In
+
+## Problems of Letting Sound In
+
 In a 2017 blog post, former CEO and founder of Detour, Andrew Mason, makes the case
 for “immersion” as one of the apps key value propositions:
 “We want to travel like locals — “tourist” is a dirty word. This form of travel is
