@@ -1,25 +1,15 @@
 ## Introduction
 
-Very rarely does the quality of a piece of technology guarantee its creator’s commercial
-success. Steve Blank, a Silicon Valley Entrepreneur and famed evangelist of the Lean Startup
+At the time of writing the notes below (mid 2018), the highest quality and profile audio tour application in my estimation was Detour, a rebound venture from Groupon founder Andrew Mason, who happens to have a degree in music technology, like myself. Despite seemingly positive reception from critics and users, Mason dropped the project in favor of an machine-listening based audio editing technology that emerged from the painstaking process of creating Detour's content. Later in the year, this content would be purchased by Bose at an undisclosed price and their app was no longer available for download. 
+
+I had enjoyed Detour, so in the wake of its shuttering, I did some research into what went wrong with the app. The reach goal was to map these pitfalls and understand what would go into designing and developing an app to replace it. Steve Blank, a Silicon Valley Entrepreneur and famed evangelist of the Lean Startup
 movement has said that “the greatest risk—and hence the greatest cause of failure—in startups is
 not in the development of the new product but in the development of customers and markets
-(Blank, 2013).” For the time being, the highest quality and profile audio tour application is
-Detour. A quick Google or Twitter search of the app yields numerous positive reviews from both
-users and critics alike. In the author’s experience, representatives at NYC business featured as
-destinations on Detour’s tours report tens of visitors a week. Yet, the application has been
-ranking between the 400’s and 700’s in the App Store’s “Travel” category over the last few
-months and is slated to be removed from the app store this year (Perez, 2018).
-It would seem that Detour and the seemingly endless supply of similar applications have
-yet to reach mainstream consciousness. Following Steve Blank’s logic, the reason for the field’s
-failure to launch has been its inability to find paying customers. Any devoted proponent of the
-Lean Startup methodology will tell you that the process of finding customers begins with getting
-out of the office and directly asking future customers what they want, a process typically called
-“customer discovery.” While there is no replacement for customer discovery when creating a
-consumer product, it is certainly possible to for a product to fail for reasons due the technological
-landscape it arrives into. In the case of Detour, one might ask whether or not Detour was hurt by
-arriving before culture was interested or even aware of the possibilities afforded by augmented
-reality audio. This essay will overview augmented reality audio and then will focus on two
+(Blank, 2013).” In the case of Detour, I wondered whether or not Detour was hurt by
+arriving before a market was interested or even aware of the possibilities afforded by augmented
+reality audio, which is what Detour had offered, albeit in a lo-fi sense. 
+
+The notes below overview augmented reality audio's history as well as two
 problem areas with augmented reality audio tours from an acoustics-based standpoint: problems
 of letting sound in and problems of superimposing sound onto the outside world.
 
