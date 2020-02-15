@@ -50,13 +50,13 @@ looking in (Trew, 2018).
 In a 2017 blog post, former CEO and founder of Detour, Andrew Mason, makes the case
 for “immersion” as one of the apps key value propositions:
 
-___“We want to travel like locals — “tourist” is a dirty word. This form of travel is___
-___typically called “experiential,” but I think “immersive” is a better term. We seek to be___
-___imbibed with an intuitive sense of what makes the people of a place different from all the___
-___other people in all the other places. By the time we depart, our trip is a success if the___
-___strangers we pass on the street no longer feel like a total mystery… Historically, Detour___
-___would be categorized as an audio tour, but today there’s a new term for it: augmented___
-___reality (Mason, 2017).”___
+_“We want to travel like locals — “tourist” is a dirty word. This form of travel is_
+_typically called “experiential,” but I think “immersive” is a better term. We seek to be_
+_imbibed with an intuitive sense of what makes the people of a place different from all the_
+_other people in all the other places. By the time we depart, our trip is a success if the_
+_strangers we pass on the street no longer feel like a total mystery… Historically, Detour_
+_would be categorized as an audio tour, but today there’s a new term for it: augmented_
+_reality (Mason, 2017).”_
 
 Testing Detour, one may be struck by the paradox in Mason’s assertion that Detour is
 immersive. Although a user is likely to visit new places and meet new people on a given tour,
