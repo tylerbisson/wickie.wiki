@@ -1,7 +1,13 @@
-### Testing 
+## Testing 
 [Model Based Testing in React with State Machines ](https://css-tricks.com/model-based-testing-in-react-with-state-machines/)
 
-### Best Practices 
+## Accessibility 
+
+### Setting up react-axe
+* article describing setup: https://web.dev/accessibility-auditing-react/
+* github issue on type error axe is not a function: https://github.com/dequelabs/react-axe/issues/121
+
+## Best Practices 
 
 **relative paths in create-react-app:**
 https://github.com/facebook/create-react-app/issues/2188
