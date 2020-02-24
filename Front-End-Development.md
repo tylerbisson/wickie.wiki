@@ -12,3 +12,4 @@ https://github.com/facebook/create-react-app/issues/2188
 https://stackoverflow.com/questions/50234858/how-to-change-eslint-settings-to-understand-absolute-import
 
 ### concise state management with Context
+https://medium.com/simply/state-management-with-react-hooks-and-context-api-at-10-lines-of-code-baf6be8302c
