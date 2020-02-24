@@ -3,5 +3,6 @@
 
 ### Best Practices 
 
-**relative paths:**
-https://medium.com/@leonardobrunolima/react-tips-working-with-relative-path-using-create-react-app-fe55c5f97a21
+**relative paths in create-react-app:**
+https://github.com/facebook/create-react-app/issues/2188
+https://stackoverflow.com/questions/50234858/how-to-change-eslint-settings-to-understand-absolute-import
