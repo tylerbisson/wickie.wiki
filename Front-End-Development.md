@@ -13,3 +13,6 @@ https://stackoverflow.com/questions/50234858/how-to-change-eslint-settings-to-un
 
 ### concise state management with Context
 https://medium.com/simply/state-management-with-react-hooks-and-context-api-at-10-lines-of-code-baf6be8302c
+
+### CSS conditional logic 
+https://adactio.com/journal/14574
