@@ -16,3 +16,6 @@ https://medium.com/simply/state-management-with-react-hooks-and-context-api-at-1
 
 ### CSS conditional logic 
 https://adactio.com/journal/14574
+
+### MSAL 
+https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/msal-js-initializing-client-applications
