@@ -19,3 +19,5 @@ https://adactio.com/journal/14574
 
 ### MSAL 
 https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/msal-js-initializing-client-applications
+
+https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/scenario-spa-acquire-token?tabs=javascript
