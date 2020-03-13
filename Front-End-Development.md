@@ -14,6 +14,9 @@ https://stackoverflow.com/questions/50234858/how-to-change-eslint-settings-to-un
 ### concise state management with Context
 https://medium.com/simply/state-management-with-react-hooks-and-context-api-at-10-lines-of-code-baf6be8302c
 
+### ADR Template 
+https://github.com/joelparkerhenderson/architecture_decision_record/blob/master/adr_template_by_michael_nygard.md
+
 ### ms fabric react building blocks 
 https://developer.microsoft.com/en-us/fabric/#/controls/web
 ### CSS conditional logic 
