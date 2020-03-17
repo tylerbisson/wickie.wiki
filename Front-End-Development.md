@@ -26,3 +26,6 @@ https://adactio.com/journal/14574
 https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/msal-js-initializing-client-applications
 
 https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/scenario-spa-acquire-token?tabs=javascript
+
+### React Testing 
+https://www.freecodecamp.org/news/8-simple-steps-to-start-testing-react-apps-using-react-testing-library-and-jest/#what-is-react-testing-library
