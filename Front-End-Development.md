@@ -29,3 +29,6 @@ https://docs.microsoft.com/bs-latn-ba/azure/active-directory/develop/scenario-sp
 
 ### React Testing 
 https://www.freecodecamp.org/news/8-simple-steps-to-start-testing-react-apps-using-react-testing-library-and-jest/#what-is-react-testing-library
+
+### knowing what to test in a react app 
+https://kentcdodds.com/blog/how-to-know-what-to-test
