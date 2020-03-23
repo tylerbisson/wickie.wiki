@@ -5,3 +5,7 @@ This project was bootstrapped with Create React App. Its important to understand
 
 ## Absolute Imports 
 We import using absolute paths in this project. This prevents bugs from arising when folders are inevitably relocated. [This thread](https://github.com/facebook/create-react-app/issues/2188) on an issue tied Create React App's repo explains how to achieve absolute imports in Create React App. [This stack overflow post](https://stackoverflow.com/questions/50234858/how-to-change-eslint-settings-to-understand-absolute-import) explains how to configure eslint to allow absolute imports. 
+
+## Testing Strategy 
+
+## State Management with Reacts Context Hook 
