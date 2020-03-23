@@ -10,6 +10,7 @@ We import using absolute paths in this project. This prevents bugs from arising 
 For all the available material about how to test react apps, few focus on _what_ to test. [This article ](https://kentcdodds.com/blog/how-to-know-what-to-test) is an exception. Its author is the creator of React Testing Library, which we have chosen to use for unit and integration testing. Here's [another article ](https://kentcdodds.com/blog/introducing-the-react-testing-library) that explains the advantages it has over something like Enzyme. Also, its worth noting that the react team recommends its use with [Create React App](https://create-react-app.dev/docs/running-tests/) and [React](https://reactjs.org/docs/testing.html) more generally. 
 
 ## State Management with Reacts Context Hook 
+To keep up with current trends and to avoid over-engineering, we decided to avoid Redux for state management, which was long fairly standard in react apps, in favor of the React useContext hook. [This two part article](https://academind.com/learn/react/redux-vs-context-api/) explains the differences and use cases between Redux and the Context hook. This choice is still somewhat controversial, so its good to read [counterarguments. ](https://blog.theodo.com/2019/07/how-i-ruined-my-application-performances-by-using-react-context-instead-of-redux/) It is possible there could come a time in this project where we feel we have to refactor to use Redux if the Context hook doesn't cut it. 
 
 ## CSS Modules 
 
