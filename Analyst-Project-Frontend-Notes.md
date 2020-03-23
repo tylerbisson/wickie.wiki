@@ -9,3 +9,9 @@ We import using absolute paths in this project. This prevents bugs from arising 
 ## Testing Strategy 
 
 ## State Management with Reacts Context Hook 
+
+## CSS Modules 
+
+## Office UI Fabric 
+
+## MSAL (Microsoft Authentication Library)
