@@ -15,6 +15,7 @@ For all the available material about how to test react apps, few focus on _what_
 ## CSS Modules 
 There are a number of ways that developers style react components and CSS Modules are a popular option we decided to use for this project. [This is an article](https://www.javascriptstuff.com/what-are-css-modules/) about how they work. We decided to use this over CSS in JS, which is recommended for Office UI Fabric. There are [lots of issues and misconceptions ](https://medium.com/@gajus/stop-using-css-in-javascript-for-web-development-fa32fb873dcc) about CSS in JS that we decided to avoid. 
 
+## Frontend Testing ADR
 
 6. Frontend Testing
 Date: 03/13/2020
